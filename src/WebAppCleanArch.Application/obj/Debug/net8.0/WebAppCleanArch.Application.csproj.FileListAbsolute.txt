@@ -1,0 +1,15 @@
+D:\Project\Paradaya\WebAppCleanArch\src\WebAppCleanArch.Application\bin\Debug\net8.0\WebAppCleanArch.Application.deps.json
+D:\Project\Paradaya\WebAppCleanArch\src\WebAppCleanArch.Application\bin\Debug\net8.0\WebAppCleanArch.Application.dll
+D:\Project\Paradaya\WebAppCleanArch\src\WebAppCleanArch.Application\bin\Debug\net8.0\WebAppCleanArch.Application.pdb
+D:\Project\Paradaya\WebAppCleanArch\src\WebAppCleanArch.Application\bin\Debug\net8.0\WebAppCleanArch.Domain.dll
+D:\Project\Paradaya\WebAppCleanArch\src\WebAppCleanArch.Application\bin\Debug\net8.0\WebAppCleanArch.Domain.pdb
+D:\Project\Paradaya\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\WebAppCleanArch.Application.csproj.AssemblyReference.cache
+D:\Project\Paradaya\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\WebAppCleanArch.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\Paradaya\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\WebAppCleanArch.Application.AssemblyInfoInputs.cache
+D:\Project\Paradaya\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\WebAppCleanArch.Application.AssemblyInfo.cs
+D:\Project\Paradaya\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\WebAppCleanArch.Application.csproj.CoreCompileInputs.cache
+D:\Project\Paradaya\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\WebAppCl.E2255FAE.Up2Date
+D:\Project\Paradaya\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\WebAppCleanArch.Application.dll
+D:\Project\Paradaya\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\refint\WebAppCleanArch.Application.dll
+D:\Project\Paradaya\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\WebAppCleanArch.Application.pdb
+D:\Project\Paradaya\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\ref\WebAppCleanArch.Application.dll
